@@ -1,0 +1,21 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+catboost==1.2.5
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.2
+reportlab==4.2.0
+torch==2.3.1
+
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-cohere==0.4.5
+langchain-groq==0.2.0   # <— upgraded
+
+cohere==5.13.6
+faiss-cpu==1.8.0
+pypdf==4.2.0
+
+
+
